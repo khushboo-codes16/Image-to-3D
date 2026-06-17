@@ -47,5 +47,5 @@ image-to-3D/
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/yourusername/nirman-task1.git
+git clone https://github.com/khushboo-codes16/Image-to-3D.git
 cd image-to-3D
